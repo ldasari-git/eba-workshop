@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Configuration;
@@ -56,16 +56,16 @@ namespace OrchardLite.Web.Controllers
                         {
                             contentItems.Add(new ContentItem
                             {
-                                Id = reader.GetInt32("Id"),
-                                Title = reader.GetString("Title"),
-                                Summary = reader.IsDBNull(reader.GetOrdinal("Summary")) ? "" : reader.GetString("Summary"),
-                                Body = reader.IsDBNull(reader.GetOrdinal("Body")) ? "" : reader.GetString("Body"),
-                                ContentType = reader.GetString("ContentType"),
-                                AuthorId = reader.GetInt32("AuthorId"),
-                                PublishedDate = reader.GetDateTime("PublishedDate"),
-                                ViewCount = reader.GetInt32("ViewCount"),
-                                IsPublished = reader.GetBoolean("IsPublished"),
-                                CreatedDate = reader.GetDateTime("CreatedDate")
+                                Id = reader.GetInt32(reader.GetOrdinal("Id")),
+                                Title = reader.GetString(reader.GetOrdinal("Title")),
+                                Summary = reader.IsDBNull(reader.GetOrdinal("Summary")) ? "" : reader.GetString(reader.GetOrdinal("Summary")),
+                                Body = reader.IsDBNull(reader.GetOrdinal("Body")) ? "" : reader.GetString(reader.GetOrdinal("Body")),
+                                ContentType = reader.GetString(reader.GetOrdinal("ContentType")),
+                                AuthorId = reader.GetInt32(reader.GetOrdinal("AuthorId")),
+                                PublishedDate = reader.GetDateTime(reader.GetOrdinal("PublishedDate")),
+                                ViewCount = reader.GetInt32(reader.GetOrdinal("ViewCount")),
+                                IsPublished = reader.GetBoolean(reader.GetOrdinal("IsPublished")),
+                                CreatedDate = reader.GetDateTime(reader.GetOrdinal("CreatedDate"))
                             });
                         }
                     }
@@ -120,16 +120,16 @@ namespace OrchardLite.Web.Controllers
                         {
                             contentItems.Add(new ContentItem
                             {
-                                Id = reader.GetInt32("Id"),
-                                Title = reader.GetString("Title"),
-                                Summary = reader.IsDBNull(reader.GetOrdinal("Summary")) ? "" : reader.GetString("Summary"),
-                                Body = reader.IsDBNull(reader.GetOrdinal("Body")) ? "" : reader.GetString("Body"),
-                                ContentType = reader.GetString("ContentType"),
-                                AuthorId = reader.GetInt32("AuthorId"),
-                                PublishedDate = reader.GetDateTime("PublishedDate"),
-                                ViewCount = reader.GetInt32("ViewCount"),
-                                IsPublished = reader.GetBoolean("IsPublished"),
-                                CreatedDate = reader.GetDateTime("CreatedDate")
+                                Id = reader.GetInt32(reader.GetOrdinal("Id")),
+                                Title = reader.GetString(reader.GetOrdinal("Title")),
+                                Summary = reader.IsDBNull(reader.GetOrdinal("Summary")) ? "" : reader.GetString(reader.GetOrdinal("Summary")),
+                                Body = reader.IsDBNull(reader.GetOrdinal("Body")) ? "" : reader.GetString(reader.GetOrdinal("Body")),
+                                ContentType = reader.GetString(reader.GetOrdinal("ContentType")),
+                                AuthorId = reader.GetInt32(reader.GetOrdinal("AuthorId")),
+                                PublishedDate = reader.GetDateTime(reader.GetOrdinal("PublishedDate")),
+                                ViewCount = reader.GetInt32(reader.GetOrdinal("ViewCount")),
+                                IsPublished = reader.GetBoolean(reader.GetOrdinal("IsPublished")),
+                                CreatedDate = reader.GetDateTime(reader.GetOrdinal("CreatedDate"))
                             });
                         }
                     }
